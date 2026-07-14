@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Treichel - Catálogo</title>
+</head>
+<body>
+
+    <!-- ===== CABEÇALHO ===== -->
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2rWL2ocypYwLU3V-eYx2By1eqHAdCgY0LqZgNYRtbqg&s" alt="Treichel" class="logo">
+        <div>
+            <h1>Treichel</h1>
+            <h2>Sempre presente na mesa do brasileiro</h2>
+        </div>
+        <button id="btnCarrinho">🛒 Carrinho (<span id="contadorCarrinho">0</span>)</button>
+    </header>
+
+    <!-- ===== BUSCA ===== -->
+    <section class="busca">
+        <input type="text" id="campoBusca" placeholder="Buscar produto...">
+    </section>
+
+    <!-- ===== CATEGORIAS ===== -->
+    <section class="categorias">
+        <h3>Categorias</h3>
+        <div class="lista-categorias">
+            <button class="categoria ativo">Todos</button>
+            <button class="categoria">Hortifruti</button>
+            <button class="categoria">Padaria</button>
+            <button class="categoria">Bebidas</button>
+            <button class="categoria">Limpeza</button>
+            <button class="categoria">Mercearia</button>
+        </div>
+    </section>
+
+    <!-- ===== CATÁLOGO DE PRODUTOS ===== -->
+    <main>
+        <h3>Produtos</h3>
+        <div class="catalogo" id="catalogo">
+
+            <!-- PRODUTO 1 -->
+            <div class="produto" data-categoria="mercearia">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYba2nRCyurWD2ddqfy6wnhcEehy5tkfDmnZg-KEgukrnWPmOJxw69iQc&s=10" alt="Arroz">
+                <h4>Arroz</h4>
+                <p class="preco">R$ 5,99</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 2 -->
+            <div class="produto" data-categoria="mercearia">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6h6E5O4hgNNoJ-KvnyPcRduvKcgOjkHOt3h3i52WYWg&s=10" alt="Feijão">
+                <h4>Feijão</h4>
+                <p class="preco">R$ 7,49</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 3 -->
+            <div class="produto" data-categoria="mercearia">
+                <img src="https://mercantilatacado.vtexassets.com/arquivos/ids/168010-800-auto?v=638321288314170000&width=800&height=auto&aspect=true" alt="Macarrão">  
+                <h4>Macarrão</h4>
+                <p class="preco">R$ 3,29</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 4 -->
+            <div class="produto" data-categoria="bebidas">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLBo2mp34DPN5kybqrC-kyB1T_bc6BoqGAY2I4LUzDg&s=10" alt="Leite">
+                <h4>Leite</h4>
+                <p class="preco">R$ 4,79</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 5 -->
+            <div class="produto" data-categoria="padaria">
+                <img src="https://hortifrutibr.vtexassets.com/arquivos/ids/163092/Mini-Pao-Frances.jpg?v=638671093808830000" alt="Pão">
+                <h4>Pão Francês</h4>
+                <p class="preco">R$ 8,50</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 6 -->
+            <div class="produto" data-categoria="mercearia">
+                <img src="https://mambodelivery.vtexassets.com/arquivos/ids/220625/280794-Cafe-Torrado-e-Moido-Gourmet-Ultimo-L-or-250g.jpg?v=638608472311430000" alt="Café">
+                <h4>Café</h4>
+                <p class="preco">R$ 15,90</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 7 -->
+            <div class="produto" data-categoria="mercearia">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVqf4FJVaTcN3zzTZ-5Gctz1u2tObF_NtbMK19PMRjkA&s=10" alt="Açúcar">
+                <h4>Açúcar</h4>
+                <p class="preco">R$ 4,20</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+            <!-- PRODUTO 8 -->
+            <div class="produto" data-categoria="mercearia">
+                <img src="https://assets.ibecom.com.br/ib.item.image.large/l-71a156d471944b5eabe1dbafb7921d7c.jpeg" alt="Óleo">
+                <h4>Óleo de Soja</h4>
+                <p class="preco">R$ 6,90</p>
+                <button class="btn-adicionar">Adicionar</button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ===== RODAPÉ ===== -->
+    <footer>
+        <p>© 2026 Treichel - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
